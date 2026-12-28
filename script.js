@@ -103,7 +103,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ── 6. TYPEWRITER EFFECT ───────────────────────────────────────
   const typewriterEl = document.getElementById('typewriter');
-  const roles = ['AI/ML Engineer', 'Deep Learning Researcher', 'Computer Vision Engineer'];
+  const roles = ['MCA AI/ML Student', 'Applied ML Developer', 'Computer Vision Enthusiast'];
   let roleIndex = 0, charIndex = 0, isDeleting = false;
 
   function typeWriter() {
@@ -141,15 +141,13 @@ document.addEventListener('DOMContentLoaded', () => {
   // ── 7. ANIMATED TERMINAL ───────────────────────────────────────
   const terminalBody = document.getElementById('terminalBody');
   const terminalLines = [
-    { text: '$ python train_model.py --epochs 100', cls: 'cmd' },
-    { text: '  Loading molecular descriptors...  [✓]', cls: 'info' },
-    { text: '  Training deep network...          [✓]', cls: 'info' },
-    { text: '  Evaluating on test set...', cls: 'info' },
-    { text: '  > AUC Score: 0.9200              [✓]', cls: 'success' },
-    { text: '  > Accuracy:  94.1%               [✓]', cls: 'success' },
-    { text: '$ git push origin research-branch', cls: 'cmd' },
-    { text: '  Patent filed. Manuscript under submission.', cls: 'info' },
-    { text: "$ echo 'ready to solve your problems'", cls: 'cmd' },
+    { text: '$ echo "My ML workflow"', cls: 'cmd' },
+    { text: '  Explore and validate data', cls: 'info' },
+    { text: '  Build a reproducible pipeline', cls: 'info' },
+    { text: '  Train and compare models', cls: 'info' },
+    { text: '  Evaluate on unseen data', cls: 'info' },
+    { text: '  Document results and limitations', cls: 'info' },
+    { text: "$ echo 'Learning by building'", cls: 'cmd' },
   ];
 
   let currentLine = 0, currentChar = 0;
